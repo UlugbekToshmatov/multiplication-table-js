@@ -2,11 +2,11 @@ const container = document.querySelector(".container");
 
 for (let i = 1; i <= 15; i++) {
     for (let j = 1; j <= 15; j++) {
-        getNumber(i, j);
+        setNumber(i, j);
     }
 }
 
-function getNumber(row, col) {
+function setNumber(row, col) {
     const numberSpan = document.createElement("span");
     numberSpan.classList.add("number");
     const value = row * col;
@@ -31,11 +31,11 @@ function getNumber(row, col) {
         numberSpan.dataset.tooltip = `${row} × ${col} = ${value}`;
     }
 
-    getposition(numberSpan, row, col);
+    setposition(numberSpan, row, col);
     container.append(numberSpan);
 }
 
-function getposition(element, row, col) {
+function setposition(element, row, col) {
     element.style.gridRow = row;
     element.style.gridColumn = col;
 }
